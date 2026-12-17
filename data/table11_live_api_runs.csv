@@ -1,0 +1,4 @@
+run,start_gas,steps,final_gas,crossed_tau_G,competencies_below_Rk,issue
+A,0.53,20,0.71,No,Multiple,Uncapped Delta K rewarded redundant items
+B,0.651,17,0.803,Yes,6 of 10,All 17 items were OpenAlex works
+C,0.739,3,0.809,Yes,9 of 10,"No SQL records, no prerequisite links"

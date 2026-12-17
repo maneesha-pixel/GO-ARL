@@ -1,0 +1,13 @@
+metric,value
+nodes,51
+directed edges,126
+importance edges,10
+coverage edges,67
+prerequisite edges,49
+density,0.0494
+strongly connected components,12
+Louvain modularity Q,0.5314
+Louvain communities,7
+lambda_2 (normalized Laplacian),0.08
+spectral gap lambda_3-lambda_2,0.0502
+course DAG longest path (tiers),3

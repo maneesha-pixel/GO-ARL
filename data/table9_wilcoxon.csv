@@ -1,0 +1,9 @@
+reference,compared,metric,p_holm,r_rb
+GO-ARL (full),Random (feasible),GAR,<0.0001,1.0
+GO-ARL (full),Popularity,GAR,<0.0001,1.0
+GO-ARL (full),Correctness-only reward,GAR,<0.0001,1.0
+GO-ARL (full),Without goal-progress term,GAR,<0.0001,0.99
+GO-ARL (full),Greedy coverage x gap,GAR,0.0046,-0.69
+GO-ARL-FA,GO-ARL (full),GAR,0.0104,0.65
+GO-ARL-FA,Greedy coverage x gap,GAR,1.0,-0.14
+GO-ARL-FA,Prerequisite rule,Steps,<0.0001,-0.91

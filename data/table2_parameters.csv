@@ -1,0 +1,28 @@
+component,parameter,value
+Goal model,R_k,0.7
+Goal model,tau_G,0.8
+Coverage,keyword weight,0.7
+Coverage,TF-IDF weight,0.3
+Coverage,edge threshold,0.15
+Feasibility,tau (default),0.4
+Simulator,assessment base,0.35
+Simulator,assessment slope,0.55
+Simulator,noise sd,0.04
+Simulator,mastery learning factor,0.4
+Reward,w1,0.4
+Reward,w2,0.3
+Reward,w3,0.2
+Reward,w4,0.1
+Reward,w5,0.15
+Reward,B,1.0
+Policy,gamma,0.9
+Policy,epsilon start,1.0
+Policy,epsilon end,0.05
+Policy,FA learning rate,0.02
+Policy,FA features,8
+Graph,PPR alpha,0.85
+Graph,Katz alpha,0.85/lambda_max
+Evaluation,seeds,30
+Evaluation,training episodes/seed,2000
+Evaluation,held-out episodes/seed,300
+Evaluation,bootstrap resamples,5000

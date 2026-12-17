@@ -1,0 +1,9 @@
+course_id,title,tier,ppr,betweenness,hits_hub,community,structural_role
+33,Capstone: Data Science Project,Advanced,0.0193,0.2367,0.0782,C7,Multi-cluster integrative hub
+39,Reinforcement Learning and Decision Making,Advanced,0.017,0.1865,0.0339,C5,ML-DL-Programming bridge
+20,Supervised Learning (Scikit-learn),Intermediate,0.0148,0.0584,0.0533,C4,Key intermediate ML gateway
+23,Time Series and Forecasting,Advanced,0.0142,0.0257,0.0529,C2,Statistics-Python hub
+28,Neural Networks (TensorFlow),Advanced,0.0132,0.0049,0.0253,C5,Python-Deep Learning bridge
+34,Database Systems and Warehousing,Intermediate,0.0128,0.0465,0.0114,C3,SQL-Data Management bridge
+38,Data Mining and Analytics,Advanced,0.0127,0.0563,0.05,C7,Statistics-Analytics hub
+24,Big Data Engineering with Spark,Advanced,0.0125,0.0502,0.0126,C3,Data Engineering-SQL bridge

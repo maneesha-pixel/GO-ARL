@@ -1,0 +1,11 @@
+rank,competency,w_k,coverage_courses,prereq_out_degree,goal_ppr,betweenness,katz,hits_authority,community
+1,Machine Learning,0.15,10,7,0.0686,0.3624,0.4849,0.1937,C4
+2,Data Analysis,0.12,10,4,0.0591,0.1665,0.3338,0.2142,C7
+3,Python,0.12,9,8,0.0582,0.2039,0.3326,0.1771,C6
+4,Statistics,0.12,7,9,0.0532,0.1439,0.221,0.0727,C2
+5,Mathematics,0.08,6,7,0.0421,0.1645,0.1684,0.0589,C1
+6,Data Management,0.07,6,4,0.0387,0.1612,0.1827,0.0825,C3
+7,SQL Database,0.1,4,3,0.0378,0.0686,0.0749,0.0144,C3
+8,Programming,0.08,5,3,0.0346,0.0776,0.0756,0.0509,C6
+9,Deep Learning,0.08,5,2,0.034,0.04,0.2264,0.037,C5
+10,Data Visualization,0.08,5,2,0.0332,0.0416,0.193,0.0986,C7
