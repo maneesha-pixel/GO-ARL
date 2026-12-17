@@ -1,0 +1,6 @@
+figs/
+__pycache__/
+*.pyc
+*.docx
+*.pdf
+manuscript.md
